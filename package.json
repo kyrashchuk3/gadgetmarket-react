@@ -1,0 +1,22 @@
+{
+  "name": "gadgetmarket-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GadgetMarket — інтернет-магазин електроніки на Next.js + Redux Toolkit (фінальний проєкт курсу React)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.5.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-redux": "^9.2.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.1.0"
+  }
+}
